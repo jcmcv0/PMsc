@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PMsc</string>
+    <string name="channel_downloads">Descargas</string>
+    <string name="widget_description">Reproductor de PMsc con portada y controles</string>
+</resources>
